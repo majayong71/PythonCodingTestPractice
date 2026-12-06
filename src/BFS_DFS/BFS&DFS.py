@@ -176,5 +176,3 @@ def solution3():
 
 
 
-
-
