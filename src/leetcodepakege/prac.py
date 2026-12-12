@@ -19,8 +19,6 @@
 #입력: nums = [3,3], 목표 = 6
 #출력: [0,1]
 
-
-
 class Solution:
     def twosum(self, nums,target):
 
@@ -54,24 +52,9 @@ class Solution:
                 right -= 1
 
 
-
-
 if __name__ == '__main__':
     s = Solution()                      # Java: Solution s = new Solution()
     result = s.twosum([2,3,5,7,11,13,17,19,23,29,31,37], 68)  # Java: s.twoSum(new int[]{2,3,5,7,11,13,17,19,23,29,31,37}, 68)
     print(result)
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
